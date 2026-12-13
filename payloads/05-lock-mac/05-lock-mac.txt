@@ -1,0 +1,20 @@
+REM ===========================================================================
+REM pixie - payload 05 of 14
+REM Made by mayshecry
+REM Title: Lock macOS
+REM Platform: macOS
+REM Category: Lock screen
+REM ---------------------------------------------------------------------------
+REM What it does:
+REM   Locks the macOS session with Control plus Command plus Q.
+REM Safety:
+REM   This payload locks the screen. Make sure you know how to unlock it before running it.
+REM Note:
+REM   Control plus Command plus Q locks the screen on macOS.
+REM ===========================================================================
+
+DEFAULTDELAY 8
+DELAY 1500
+
+CONTROL GUI q
+DELAY 500

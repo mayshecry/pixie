@@ -1,0 +1,39 @@
+REM ===========================================================================
+REM pixie - payload 02 of 14
+REM Made by mayshecry
+REM Title: Large star-bordered banner
+REM Platform: Windows 10 / 11
+REM Category: Banner
+REM ---------------------------------------------------------------------------
+REM What it does:
+REM   Opens Notepad and types a larger star-bordered banner.
+REM Safety:
+REM   Harmless typing demo. Use only on a machine you own or have explicit permission to test.
+REM ===========================================================================
+
+DEFAULTDELAY 8
+DELAY 1500
+
+GUI r
+DELAY 700
+STRING notepad
+ENTER
+DELAY 1200
+STRING * * * * * * * * * * * * * * * * * * * * * * *
+ENTER
+STRING *                                           *
+ENTER
+STRING *                 P I X I E                 *
+ENTER
+STRING *                                           *
+ENTER
+STRING *          A USB keyboard demo set          *
+ENTER
+STRING *                                           *
+ENTER
+STRING *             Made by mayshecry             *
+ENTER
+STRING *                                           *
+ENTER
+STRING * * * * * * * * * * * * * * * * * * * * * * *
+ENTER

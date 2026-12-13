@@ -1,0 +1,18 @@
+REM ===========================================================================
+REM pixie - payload 04 of 14
+REM Made by mayshecry
+REM Title: Lock Windows
+REM Platform: Windows 10 / 11
+REM Category: Lock screen
+REM ---------------------------------------------------------------------------
+REM What it does:
+REM   Locks the Windows session with the Windows key plus L.
+REM Safety:
+REM   This payload locks the screen. Make sure you know how to unlock it before running it.
+REM ===========================================================================
+
+DEFAULTDELAY 8
+DELAY 1500
+
+GUI l
+DELAY 500

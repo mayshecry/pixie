@@ -1,0 +1,41 @@
+REM ===========================================================================
+REM pixie - payload 03 of 14
+REM Made by mayshecry
+REM Title: Banner in TextEdit
+REM Platform: macOS
+REM Category: Banner
+REM ---------------------------------------------------------------------------
+REM What it does:
+REM   Opens TextEdit on macOS and types a bordered ASCII banner.
+REM Safety:
+REM   Harmless typing demo. Use only on a machine you own or have explicit permission to test.
+REM Note:
+REM   On macOS, GUI is the Command key.
+REM ===========================================================================
+
+DEFAULTDELAY 8
+DELAY 2000
+
+GUI SPACE
+DELAY 1000
+STRING TextEdit
+ENTER
+DELAY 1500
+STRING ########################################
+ENTER
+STRING #                                      #
+ENTER
+STRING #              P I X I E               #
+ENTER
+STRING #                                      #
+ENTER
+STRING #          USB keyboard demos          #
+ENTER
+STRING #                                      #
+ENTER
+STRING #          Made by mayshecry           #
+ENTER
+STRING #                                      #
+ENTER
+STRING ########################################
+ENTER

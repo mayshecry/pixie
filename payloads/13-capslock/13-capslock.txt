@@ -1,0 +1,32 @@
+REM ===========================================================================
+REM pixie - payload 13 of 14
+REM Made by mayshecry
+REM Title: CapsLock toggle
+REM Platform: Windows 10 / 11
+REM Category: Keyboard state
+REM ---------------------------------------------------------------------------
+REM What it does:
+REM   Opens Notepad and toggles CapsLock twice to show the keyboard state change.
+REM Safety:
+REM   CapsLock is toggled twice and returned to its starting state. The case of the middle line depends on the starting state.
+REM ===========================================================================
+
+DEFAULTDELAY 8
+DELAY 1500
+
+GUI r
+DELAY 700
+STRING notepad
+ENTER
+DELAY 1200
+REM The case of the middle line depends on the starting CapsLock state.
+STRING CapsLock state test:
+ENTER
+CAPSLOCK
+DELAY 300
+STRING This line was typed after toggling CapsLock.
+ENTER
+CAPSLOCK
+DELAY 300
+STRING CapsLock toggled back.
+ENTER

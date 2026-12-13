@@ -1,0 +1,30 @@
+REM ===========================================================================
+REM pixie - payload 14 of 14
+REM Made by mayshecry
+REM Title: Farewell and lock
+REM Platform: Windows 10 / 11
+REM Category: Finale
+REM ---------------------------------------------------------------------------
+REM What it does:
+REM   Types a short farewell in Notepad, waits, then locks the Windows session.
+REM Safety:
+REM   The final step locks the screen. Close Notepad after unlocking.
+REM ===========================================================================
+
+DEFAULTDELAY 8
+DELAY 1500
+
+GUI r
+DELAY 700
+STRING notepad
+ENTER
+DELAY 1200
+STRING Thanks for testing the pixie demo set.
+ENTER
+STRING Nothing was saved or changed.
+ENTER
+ENTER
+STRING Unlock with your normal password to continue.
+ENTER
+DELAY 2000
+GUI l

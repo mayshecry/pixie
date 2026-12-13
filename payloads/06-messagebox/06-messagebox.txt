@@ -1,0 +1,21 @@
+REM ===========================================================================
+REM pixie - payload 06 of 14
+REM Made by mayshecry
+REM Title: Harmless message box
+REM Platform: Windows 10 / 11
+REM Category: Command
+REM ---------------------------------------------------------------------------
+REM What it does:
+REM   Opens a harmless message box using the built-in PowerShell host.
+REM Safety:
+REM   Uses only built-in Windows components. If PowerShell is restricted by policy, the dialog will not appear; nothing is changed.
+REM ===========================================================================
+
+DEFAULTDELAY 8
+DELAY 1500
+
+GUI r
+DELAY 700
+STRING powershell -NoProfile -Command "[System.Windows.MessageBox]::Show('Hello from a USB device!','pixie')"
+ENTER
+DELAY 3000

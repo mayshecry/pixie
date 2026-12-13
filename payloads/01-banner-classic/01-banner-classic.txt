@@ -1,0 +1,39 @@
+REM ===========================================================================
+REM pixie - payload 01 of 14
+REM Made by mayshecry
+REM Title: Banner in Notepad
+REM Platform: Windows 10 / 11
+REM Category: Banner
+REM ---------------------------------------------------------------------------
+REM What it does:
+REM   Opens Notepad and types a bordered ASCII banner. Nothing is saved or deleted.
+REM Safety:
+REM   Harmless typing demo. Use only on a machine you own or have explicit permission to test.
+REM ===========================================================================
+
+DEFAULTDELAY 8
+DELAY 1500
+
+GUI r
+DELAY 700
+STRING notepad
+ENTER
+DELAY 1200
+STRING ########################################
+ENTER
+STRING #                                      #
+ENTER
+STRING #              P I X I E               #
+ENTER
+STRING #                                      #
+ENTER
+STRING #          USB keyboard demos          #
+ENTER
+STRING #                                      #
+ENTER
+STRING #          Made by mayshecry           #
+ENTER
+STRING #                                      #
+ENTER
+STRING ########################################
+ENTER

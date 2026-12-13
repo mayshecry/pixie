@@ -1,0 +1,23 @@
+REM ===========================================================================
+REM pixie - payload 07 of 14
+REM Made by mayshecry
+REM Title: Calculator demo
+REM Platform: Windows 10 / 11
+REM Category: Command
+REM ---------------------------------------------------------------------------
+REM What it does:
+REM   Opens Calculator and types 2+2= into the display.
+REM Safety:
+REM   Calculator may already be open; the payload types into whichever Calculator window is active.
+REM ===========================================================================
+
+DEFAULTDELAY 8
+DELAY 1500
+
+GUI r
+DELAY 700
+STRING calc
+ENTER
+DELAY 1500
+STRING 2+2=
+DELAY 1000

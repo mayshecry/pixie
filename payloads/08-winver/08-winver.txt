@@ -1,0 +1,21 @@
+REM ===========================================================================
+REM pixie - payload 08 of 14
+REM Made by mayshecry
+REM Title: About Windows
+REM Platform: Windows 10 / 11
+REM Category: Command
+REM ---------------------------------------------------------------------------
+REM What it does:
+REM   Opens the About Windows dialog (winver).
+REM Safety:
+REM   Read-only dialog; close it when finished.
+REM ===========================================================================
+
+DEFAULTDELAY 8
+DELAY 1500
+
+GUI r
+DELAY 700
+STRING winver
+ENTER
+DELAY 1200

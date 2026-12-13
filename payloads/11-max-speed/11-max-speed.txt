@@ -1,0 +1,27 @@
+REM ===========================================================================
+REM pixie - payload 11 of 14
+REM Made by mayshecry
+REM Title: Maximum-speed typing
+REM Platform: Windows 10 / 11
+REM Category: Typing
+REM ---------------------------------------------------------------------------
+REM What it does:
+REM   Opens Notepad and types a long line with no deliberate per-character delay.
+REM Safety:
+REM   Very fast typing can drop characters on some hosts. That is a timing limit, not a malfunction.
+REM ===========================================================================
+
+DEFAULTDELAY 0
+DELAY 1500
+
+GUI r
+DELAY 700
+STRING notepad
+ENTER
+DELAY 1200
+STRING This payload types as quickly as the USB connection allows.
+ENTER
+STRING Some systems may drop characters at this speed; that is a timing limit, not a failure.
+ENTER
+STRING If you see missing letters, slow the script down or try another USB port.
+ENTER

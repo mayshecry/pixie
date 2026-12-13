@@ -1,0 +1,31 @@
+REM ===========================================================================
+REM pixie - payload 10 of 14
+REM Made by mayshecry
+REM Title: Paragraph typing
+REM Platform: Windows 10 / 11
+REM Category: Typing
+REM ---------------------------------------------------------------------------
+REM What it does:
+REM   Opens Notepad and types a short paragraph with natural pauses.
+REM Safety:
+REM   Harmless typing demo. Nothing is saved or deleted.
+REM ===========================================================================
+
+DEFAULTDELAY 8
+DELAY 1500
+
+GUI r
+DELAY 700
+STRING notepad
+ENTER
+DELAY 1200
+STRING Welcome to the pixie demo set.
+ENTER
+ENTER
+STRING This window is only a typing test.
+ENTER
+STRING Nothing here is saved, sent, or changed.
+ENTER
+ENTER
+STRING Close Notepad when you are finished.
+ENTER

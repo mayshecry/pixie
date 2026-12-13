@@ -1,0 +1,21 @@
+REM ===========================================================================
+REM pixie - payload 09 of 14
+REM Made by mayshecry
+REM Title: Open example.com
+REM Platform: Windows 10 / 11
+REM Category: Command
+REM ---------------------------------------------------------------------------
+REM What it does:
+REM   Opens https://example.com in the default browser.
+REM Safety:
+REM   Requires network access. The URL is intentionally simple; change it if you want a different destination.
+REM ===========================================================================
+
+DEFAULTDELAY 8
+DELAY 1500
+
+GUI r
+DELAY 700
+STRING https://example.com
+ENTER
+DELAY 2500
